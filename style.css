@@ -1,0 +1,194 @@
+body{
+    background-color: black;
+    color: white;
+    margin: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 14px;
+}
+
+.container_navigation a{
+    text-decoration: none;
+    color: white;
+}
+
+.logo img{
+    width: 15vw;
+}
+.nav_links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+
+}
+.nav_links li{
+    padding: 0 20px;
+}
+.container_navigation{
+    display: flex;
+    padding: 10px 18px;
+    min-height: 50px;
+   
+    justify-content: space-between;
+    align-items: center;
+
+}
+.home_container{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.25)),url('../planche_Foto.avif');
+    background-size:cover;
+    background-attachment:fixed;
+    height:100vh;
+    margin: 0;
+}
+.home_container h1{
+    font-size:50px;
+     margin: 0;
+    padding: 300px 0 0 50px;
+}
+.home_container h3{
+    padding-left: 80px;
+}
+.home_container button{
+    border-style: none;
+    padding: 10px 20px 10px 20px;
+    color: whitesmoke;
+    margin: 0 0 0 80px;
+    border-radius: 5px;
+    background: #a3b18a;
+    cursor: pointer;
+    transition-duration: .5s;
+}
+.home_container button:hover{
+    background-color: #588157;
+    box-shadow: #383838 1px 10px 20px;
+}
+.unter_container1{
+    display: flex;
+    justify-content:space-around;
+    padding: 20px;
+}
+.unter_container2{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+
+}
+.text_inhalt1{
+    padding: 20px;
+    width: 40vw;
+    border-left: #588157 solid 1px;
+    height: min-content;
+    
+}
+.text_inhalt2{
+    padding: 20px;
+    direction: rtl;
+    width: 40vw;
+    border-right: #588157 solid 1px;
+    height: min-content;
+}
+
+ .equipment_foto{
+    width: auto;
+    height: 65vh;
+    border-radius: 6px;
+}
+.team_foto{
+    width: 40vw;
+    height: auto;
+    border-radius: 6px;
+
+}
+.join_us{
+    font-size: 70px;
+    letter-spacing: 5px;
+    margin: 150px 150px 0 150px;
+    text-align: center;
+    background-color: black;
+    border-radius: 5px;
+    background-color: #5881578c;
+    border-left: solid 8px #a3b18a;
+    
+} 
+
+/*Neuer Section*/
+.anmeldung_container{
+    background-color:#000;
+    display: flex;
+    flex: 1;
+    padding: 20px;
+    height: 70vh;
+}
+.anmeldung_container li{
+    list-style: none;
+}
+.spalten_halter{
+    display: flex;
+    flex-direction: column;
+    background-color:#191919c6;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+/*Animation*/
+/*content hiding*/
+.content{
+    max-height: 0;
+    overflow: hidden;
+    transition:ease-in-out .5s;
+    padding: 0 20px 0 20px;
+}
+/*content showing*/
+.content.open{
+    max-height: 250px;
+    color: whitesmoke;
+}
+.inhalt_halter{
+    padding: 10px 0 0 10px;
+    border-bottom: whitesmoke solid 1px;
+    background-color: #191919;
+}
+.button{
+    border-style: none;
+    background: #191919;
+    color: whitesmoke;
+    cursor: pointer; transition-duration: .5s;
+
+}
+.button:hover{
+    color:#588157;
+    
+}
+.treppe_img{
+    width: 50vw;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.title_anmeldung{
+    padding: 0 20px 20px 20px ;
+}
+
+.animierung{
+    height: 40vh;
+    background-color: #588157;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.animierung button{
+    border-style: none;
+    padding: 10px 20px 10px 20px;
+    color: whitesmoke;
+    margin: 0 0 0 50px;
+    border-radius: 5px;
+    background: #000;
+    cursor: pointer;
+    transition-duration: .5s;
+}
+.animierung button:hover{
+    background-color: #588157;
+    box-shadow: #383838 1px 10px 20px;
+    
+}
