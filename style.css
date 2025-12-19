@@ -34,7 +34,7 @@ body{
 
 }
 .home_container{
-    background-image:linear-gradient(rgba(0, 0, 0, 0.25)),url('../planche_Foto.avif');
+    background-image:linear-gradient(rgba(0, 0, 0, 0.25)),url('planche_Foto.avif');
     background-size:cover;
     background-attachment:fixed;
     height:100vh;
