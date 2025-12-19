@@ -137,16 +137,20 @@ body{
     overflow: hidden;
     transition:ease-in-out .5s;
     padding: 0 20px 0 20px;
+    
 }
 /*content showing*/
 .content.open{
     max-height: 250px;
     color: whitesmoke;
+     
+    
 }
 .inhalt_halter{
     padding: 10px 0 0 10px;
     border-bottom: whitesmoke solid 1px;
     background-color: #191919;
+    overflow: auto;
 }
 .button{
     border-style: none;
